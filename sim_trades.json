@@ -1,0 +1,26 @@
+[
+  {
+    "symbol": "BTCUSDT",
+    "quantity": 20.0,
+    "buy_price": 114893.75,
+    "time": "2025-08-07T12:15:35.620777"
+  },
+  {
+    "symbol": "PEPEUSDT",
+    "quantity": 1000000000.0,
+    "buy_price": 1.052e-05,
+    "time": "2025-08-07T12:15:50.466687"
+  },
+  {
+    "symbol": "AAVEUSDT",
+    "quantity": 1000.0,
+    "buy_price": 267.47,
+    "time": "2025-08-07T12:19:43.641245"
+  },
+  {
+    "symbol": "TURBOUSDT",
+    "quantity": 1000000000.0,
+    "buy_price": 0.004333,
+    "time": "2025-08-07T12:20:49.725768"
+  }
+]
